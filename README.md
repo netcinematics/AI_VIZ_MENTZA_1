@@ -21,6 +21,7 @@ _____________
 ### CONCEPTUAL:
     - CONCEPTUAL_SPECTROSCOPY == visual_concepts
     - SEMANTIC_ACCESSIBILITY == exactification.
+    - SEMANTIC_INACCESSIBILITY == actually lexically obtuse, convoluted, obfuscated.
     - AXIOM_COLLECTOR == neologistic_seeker.
     - GIGANTIC_TXT == GIGA_TXT_AVERZA == aversion to gigantic text.
     - SUBLIMINAL_TXT_AVERSION == TXT_AVERZA
@@ -34,18 +35,35 @@ _____________
     - HATECASTING == actual_hate_projection
     - INNERMENTZA == actual_inward_focus mental_ability
     - METAMENTZA == actual_outward_focus mental_ability
+    - DIMZAMENTZA == actual_diminished_mental_ability
     - CONCEPTUAL_BREAKDOWN = actual conceptual disreflection of actual_relity
     - aDISaREFLECTZa == actual disreflection of actual_reality
     - aENaREFLECTZa == actual reflection of actual_reality free of conceptual_distortion.
-    - 
+    - ATOMIXA == COMBINABLE TXT of BITZ. 
+    - ABITZA == TOKENS.
+    - AXIOMIXA == actual axioms of extra intellect
+    - AXI == actual_extra_intellect
+    - WORDMUD == actual incoherent tokens == aDIMZaWORDZa
+    - BETTERWORDZ == actual_better_words == aXTRaWORDZa
+    - aCONJUXa == aNONaCONJUXa == aDISaCONJUXa == aENaCONJUXa
+    - aCONFLIXa == actual extra ordinary conflict friction
+    - aENaCONFLIXa == REMEDY
+    - aDISaCONFLIXa == MALADY
+    - ENDLESS_DISPUTE == PERPETUAL_CONFUSION == CONCEPTUAL_PINWHEEL_SPIN
+    - aTWIZTa == aDISaTWIZTa, aENaTWIZTa
+    - aINVERZa == aDISaINVERZa, aENaINVERZa
+    
 ____________
 ### BOOX:
-    - BOOX of WORDMATHZ
+    - BOOX of WORDMATHZ == aBOOXaWORDZa
     - BOOX of TXTZ
     - BOOX of AXIOMZ
     - BOOX of ATOMIX
+    - BOOX of BITZ
     - BOOX of XTRA
     - BOOX of PHENOMZ
+    - BOOX of SPECTRA
+    - BOOX of LAWZ
 ____________
 ### GIGA_TXTZ && DIMCONJUGA_TXTZ && MISNOMER_TXTZ:
     Actual Gigantic Texts, as cause of subliminal_text_aversion of concept expression.
@@ -59,6 +77,7 @@ ____________
     - Subterfuge / Mischief / Poison / Chicanery / Disception
     - Narcissism / Metacognition
     - Bias / Discrimination / Stigma / Bully / Troll
+    - Groupthink -> Groupecho -> SOCIOECHO -> aECHOZa -> aSOCIOaECHOZa
 ____________
 ### THEORIES:
     - aTHEORYZaDIMZa == theory_of_diminished_mentality
@@ -72,3 +91,9 @@ ____________
     - METACOG_RADAR
     - XTRAMENTZA_RADAR
     - INVERSE_RADAR
+
+___________
+
+### AXIOMIXA
+
+    > "Agree to Disagree" was worst agreement in history!
