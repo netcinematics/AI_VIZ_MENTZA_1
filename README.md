@@ -54,6 +54,7 @@ _____________
     - aINVERZa == aDISaINVERZa, aENaINVERZa
     - METASTATE -> XTRASTATE -> DIMZSTATE -> aDISaSTATEa -> aENaSTATEa
     - aVERZa == aDISaVERZa -> aENaVERZa -> aTWIZTaVERZa -> aXTRaVERZa
+    - aDISTORTZa => aDISTORTZaSIGNa
     
 ____________
 ### BOOX:
@@ -67,9 +68,8 @@ ____________
     - BOOX of SPECTRA
     - BOOX of LAWZ
 ____________
-### GIGA_TXTZ && DIMCONJUGA_TXTZ && MISNOMER_TXTZ:
+### GIGA_TXTZ && DIMCONJUGA_TXTZ
     Actual Gigantic Texts, as cause of subliminal_text_aversion of concept expression.
-    Actual 'fragilistic' words that do mean what they seem to mean. As in "FragilEnglish".
     And Diminished conjugation ability as cause of subliminal_text_aversion.
     - Encouragement / Discouragement
     - Vocabulary / Semantics
@@ -78,8 +78,7 @@ ____________
     - Think / Thought / Belief / Believe
     - Subterfuge / Mischief / Poison / Chicanery / Disception
     - Narcissism / Metacognition
-    - Bias / Discrimination / Stigma / Bully / Troll
-    - Groupthink -> Groupecho -> SOCIOECHO -> aECHOZa -> aSOCIOaECHOZa
+
 ____________
 ### THEORIES:
     - aTHEORYZaDIMZa == theory_of_diminished_mentality
@@ -106,4 +105,23 @@ ____________
     Actual literal / lexical pollution/dilution and mentzaposion / mentzadimza / mentzabloxa
     mentzadilutza, mentzatoxica, inneramentza xtramentza, bloxamentza, dimzamentza.
     - I have every right, right/left, right/wrong, write it down.
+    - The word "literally", is literally diluted.
+    - The word "meta", is literally polluted.
+
+_____________
+
+### aMISNOMERZa
+    Actual 'fragilistic' words that do mean what they seem to mean. As in "FragilEnglish".
+    - Bias / Discrimination / Stigma / Bully / Troll
+    - Groupthink -> Groupecho -> SOCIOECHO -> aECHOZa -> aSOCIOaECHOZa
+    - Logic Flaws: straw-man, red-herring, ad hominem.
+    - lethologica, aphasia: TOT tip of tongue.
+    - polysemy, homonymy, etymology, 
+    - equivocation, euphamism,
+    - brain-washing -> brainclogging -> brainclogs
     - 
+
+
+
+
+    
