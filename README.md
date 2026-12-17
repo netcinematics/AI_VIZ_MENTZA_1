@@ -52,6 +52,8 @@ _____________
     - ENDLESS_DISPUTE == PERPETUAL_CONFUSION == CONCEPTUAL_PINWHEEL_SPIN
     - aTWIZTa == aDISaTWIZTa, aENaTWIZTa
     - aINVERZa == aDISaINVERZa, aENaINVERZa
+    - METASTATE -> XTRASTATE -> DIMZSTATE -> aDISaSTATEa -> aENaSTATEa
+    - aVERZa == aDISaVERZa -> aENaVERZa -> aTWIZTaVERZa -> aXTRaVERZa
     
 ____________
 ### BOOX:
@@ -97,3 +99,11 @@ ___________
 ### AXIOMIXA
 
     > "Agree to Disagree" was worst agreement in history!
+
+____________
+
+### AMBIGUOSITY
+    Actual literal / lexical pollution/dilution and mentzaposion / mentzadimza / mentzabloxa
+    mentzadilutza, mentzatoxica, inneramentza xtramentza, bloxamentza, dimzamentza.
+    - I have every right, right/left, right/wrong, write it down.
+    - 
